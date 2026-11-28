@@ -1,157 +1,139 @@
 {
-  "scraped_at": "2026-11-27 17:41:07 UTC",
+  "scraped_at": "2026-11-28 16:26:48 UTC",
   "source": "BBC News RSS",
-  "total": 33,
+  "total": 25,
   "headlines": [
     {
-      "title": "Watch: What has happened to DWP online services?",
-      "link": "https://www.bbc.co.uk/news/videos/cqm251rv0vyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 17:17:11 GMT",
-      "description": "The work and pensions secretary has said an investigation is looking into a \"serious cyber incident\" affecting his government department."
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 13:36:36 GMT",
+      "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
     },
     {
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 09:07:48 GMT",
-      "description": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 16:01:09 GMT",
+      "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
     },
     {
-      "title": "John Simpson: Ukraine is bowed but still unbroken as freezing weather sets in",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 15:18:51 GMT",
-      "description": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?"
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 16:18:15 GMT",
+      "description": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
     },
     {
-      "title": "Police look for more than 100 gig-goers to help Co-op Live probe",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5vnpggnpo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 16:40:22 GMT",
-      "description": "Rap fans say people were \"choking\" and \"coughing up blood\" towards the end of Don Toliver's gig."
+      "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 15:46:34 GMT",
+      "description": "Two forces are being investigated after Friday's late night crash on Rugeley Road in Hednesford."
     },
     {
-      "title": "'I wouldn't be here today without you': Student's praise for man who stopped Huntingdon train attacker",
-      "link": "https://www.bbc.co.uk/news/articles/ck792lq4xrero?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 07:53:24 GMT",
-      "description": "Astrid credits Stephen Crean with saving her life during the Huntingdon train attack last year."
+      "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 14:43:12 GMT",
+      "description": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian."
     },
     {
-      "title": "Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 15:15:19 GMT",
-      "description": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck."
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 10:34:58 GMT",
+      "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
     },
     {
-      "title": "NHS boss warns of 'horrible spike' in flu as hospital admissions surge",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 09:57:37 GMT",
-      "description": "Health officials are urging those at risk of getting flu to get vaccinated as soon as possible."
+      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 01:12:28 GMT",
+      "description": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops."
     },
     {
-      "title": "Watch: Catherine joins cancer support group in new documentary",
-      "link": "https://www.bbc.co.uk/news/videos/c6879eqe01e0o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:11:22 GMT",
-      "description": "The documentary features her personal thoughts on her illness and recovery, following her cancer diagnosis."
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 16:18:58 GMT",
+      "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
     },
     {
-      "title": "'We have no interest in hearing from Huw Edwards', Downing Street says",
-      "link": "https://www.bbc.co.uk/news/articles/c60mdl2y2w3do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 14:33:10 GMT",
-      "description": "There has been a backlash against new interviews with the disgraced former BBC News presenter."
+      "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 03:03:36 GMT",
+      "description": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost."
     },
     {
-      "title": "Body found in woodland confirmed as missing Kelsey Hunter",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2e315rz00o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 17:03:03 GMT",
-      "description": "Kelsey Hunter's body was found in a wooded area near the village of Springholm where she lived."
+      "title": "The AI-powered race to get GTA 6 onto PC before Rockstar",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 01:30:50 GMT",
+      "description": "With an official PC version potentially still months away, fans are getting impatient."
     },
     {
-      "title": "Dec Donnelly says I'm a Celebrity tension 'became much bigger deal than it should have'",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1k8qx7q4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 14:06:20 GMT",
-      "description": "The co-hosts discussed tensions that flared between Mariella Frostrup and AJ Odudu on the show."
+      "title": "Flu cases are rising - should you get a vaccine now?",
+      "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 01:03:11 GMT",
+      "description": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?"
     },
     {
-      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-      "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 06:09:31 GMT",
-      "description": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia."
+      "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
+      "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 27 Nov 2026 22:03:22 GMT",
+      "description": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
     },
     {
-      "title": "Is it a cold, flu or Covid? How to tell the difference",
-      "link": "https://www.bbc.co.uk/news/articles/cly1rryv2ryo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 09:43:38 GMT",
-      "description": "How to tell if you have cold, flu or Covid and how to look after yourself."
+      "title": "Man arrested on suspicion of murdering girl, 16",
+      "link": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 14:47:51 GMT",
+      "description": "The girl was found at a property in east London on Friday afternoon after fears about her welfare."
     },
     {
-      "title": "My self-care ritual is a meal at a fancy restaurant - on my own",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 10:10:36 GMT",
-      "description": "Solo-dining is being embraced as a self-care trend and it's reshaping the restaurant industry."
+      "title": "Channel 4 executive defends Huw Edwards documentary",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 14:42:33 GMT",
+      "description": "The broadcaster defends its decision to interview the disgraced ex-BBC newsreader in an upcoming documentary."
     },
     {
-      "title": "Met Police ruined my life, says Kenyan man wrongly convicted over attack on UK couple",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 00:48:11 GMT",
-      "description": "Evidence from a British police officer helped convict Ali Kololo over a 2011 attack in the Kenyan resort of Lamu."
+      "title": "Girl honoured for shielding sister in Southport attack",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgkl76167qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 13:21:47 GMT",
+      "description": "Police say her actions almost certainly saved her sister's life."
     },
     {
-      "title": "What we know about Department for Work and Pensions 'cyber incident'",
-      "link": "https://www.bbc.co.uk/news/articles/ck1l0e946dqmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 13:57:37 GMT",
-      "description": "Nearly all of the DWP's online systems have been taken down, including those for pensions, universal credit and Pip applications."
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 14:10:01 GMT",
+      "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
     },
     {
-      "title": "Why snooker could be the most mentally challenging sport",
-      "link": "https://www.bbc.co.uk/sport/snooker/articles/cm174wqxk8lpo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 17:00:10 GMT",
-      "description": "With Mark Allen the latest snooker player to talk about his mental health struggles, BBC Sport looks at why the sport is so mentally challenging - and what is being done to help."
+      "title": "Actor and comedian PJ Gallagher dies aged 51",
+      "link": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 13:34:39 GMT",
+      "description": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders."
     },
     {
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 06:04:51 GMT",
-      "description": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them."
+      "title": "Specialist 'quad squad' called in to deliver shocked couple's four babies",
+      "link": "https://www.bbc.co.uk/news/articles/cjdx10k6ln6lo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 27 Nov 2026 11:59:05 GMT",
+      "description": "A team of 30 clinicians helped deliver the quadruplets, following a one in 700,000 pregnancy."
     },
     {
-      "title": "Ex-media executive admits saying Australian child sex abuse survivor 'looking to be raped again'",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5grlq78n9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 11:44:40 GMT",
-      "description": "The former Murdoch media executive was overheard at an event referring to the way Grace Tame was dressed."
+      "title": "Why I don't always tell potential employers I'm dyslexic",
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 24 Nov 2026 00:00:47 GMT",
+      "description": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests."
     },
     {
-      "title": "Fury cleared to fight Joshua after wife retracts schizophrenia claim",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c539gd2x2ye1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:13:15 GMT",
-      "description": "Tyson Fury is medically cleared to fight Anthony Joshua in December after the bout was put in jeopardy by claims of a schizophrenia diagnosis."
+      "title": "Bellingham's backing of reporter praised after viral clip",
+      "link": "https://www.bbc.co.uk/news/articles/cqkg5d3078zro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 26 Nov 2026 06:25:29 GMT",
+      "description": "A clip of Jude Bellingham preventing someone from interrupting a reporter has gone viral."
     },
     {
-      "title": "Tory candidates must sign pledge to scrap net-zero targets, says Badenoch",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy95295835o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 16:42:22 GMT",
-      "description": "The Tory leader says her \"candidates covenant\" would build trust in the party, but some ex-MPs have criticised the move."
+      "title": "Robotic exoskeleton helps boy, 7, take first steps",
+      "link": "https://www.bbc.co.uk/news/articles/c6m2517m8804o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 27 Nov 2026 12:09:27 GMT",
+      "description": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says."
     },
     {
-      "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 17:19:31 GMT",
-      "description": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children."
-    },
-    {
-      "title": "Five Gladiators will not return for new BBC series",
-      "link": "https://www.bbc.co.uk/news/articles/cm0jx92d07n5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:36:06 GMT",
-      "description": "The programme is set to feature a host of new faces when it returns to screens next year."
-    },
-    {
-      "title": "Rape charge for most 'swiped-right' man on Tinder",
-      "link": "https://www.bbc.co.uk/news/articles/cqkg5yxkl384o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:41:41 GMT",
-      "description": "Stefan-Pierre Tomlin, 36, is charged with rape following a reported assault at The Groucho Club in Soho."
-    },
-    {
-      "title": "Tube strike ends but more dates set for December",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnzx2wdm0o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:57:40 GMT",
-      "description": "More industrial action by the RMT is planned for December, January and February."
+      "title": "Jilted bride who went ahead with her wedding alone finally walks down the aisle",
+      "link": "https://www.bbc.co.uk/news/articles/cxp80yln85nyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 25 Nov 2026 06:06:26 GMT",
+      "description": "Guests burst into applause as Swansea bride Kayley Stead, jilted in 2022, finally says \"I do\"."
     },
     {
       "title": "Download now",
@@ -160,46 +142,16 @@
       "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests"
     },
     {
-      "title": "Relive the origins of Panem’s deadliest games",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m002tsct?at_mid=r6R9pcNOTr&at_campaign=The_Hunger_Games_The_Ballad_of_Songbirds_and_Snakes&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p5wm&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Hunger_Games_The_Ballad_of_Songbirds_and_Snakes&at_bbc_team=BBC&at_creation=Film",
-      "published": "Sat, 14 Nov 2026 01:58:04 GMT",
-      "description": "Every saga has a beginning. Snow will do anything for power, but the odds are against him"
+      "title": "Wales end Nations Championship with hearty win over Japan",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm7021z6xze6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 15:26:10 GMT",
+      "description": "Wales end their year with another victory against Japan, winning 40-10 in a six-try display at the Allianz Stadium in Twickenham."
     },
     {
-      "title": "Man Utd trigger Fernandes' one-year contract extension",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 15:08:41 GMT",
-      "description": "Manchester United activate an option on captain Bruno Fernandes' contract, extending it until 2028."
-    },
-    {
-      "title": "Cricket Australia may not like sandpaper forum findings - Vaughan",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 14:05:57 GMT",
-      "description": "Cricket Australia will not like what it finds from a forum into the sandpaper scandal, according to former England captain Michael Vaughan."
-    },
-    {
-      "title": "Arsenal head coach Slegers leaves by mutual consent",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 16:14:34 GMT",
-      "description": "Arsenal part company with head coach Renee Slegers by mutual consent after a disappointing start to the season."
-    },
-    {
-      "title": "England outclass Australia again to take series lead",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9d704g26z4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 11:45:14 GMT",
-      "description": "England reaffirm their advantage over a struggling Australia in white-ball cricket with a seven-wicket thrashing in the third T20 at The Gabba."
-    },
-    {
-      "title": "Fury cleared to fight Joshua after wife retracts schizophrenia claim",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c539gd2x2ye1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:13:15 GMT",
-      "description": "Tyson Fury is medically cleared to fight Anthony Joshua in December after the bout was put in jeopardy by claims of a schizophrenia diagnosis."
-    },
-    {
-      "title": "'I am not a magician' - what can Maresca's Man City learn from watertight Arsenal?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cknv47dee54zo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 14:37:58 GMT",
-      "description": "Manchester City's leaky defence faces one of the most difficult games of the season with a trip to watertight Arsenal, aiming to put right their patchy recent form."
+      "title": "GB miss out on Davis Cup final as Alcaraz stars for Spain",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 14:43:43 GMT",
+      "description": "Great Britain are unable to give Leon Smith the perfect send-off as Davis Cup captain as Spain claim a 2-0 victory in the semi-finals."
     }
   ]
 }
