@@ -1,121 +1,163 @@
 {
-  "scraped_at": "2026-12-06 16:38:57 UTC",
+  "scraped_at": "2026-12-07 21:04:43 UTC",
   "source": "BBC News RSS",
-  "total": 24,
+  "total": 34,
   "headlines": [
     {
-      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 15:00:43 GMT",
-      "description": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster."
+      "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+      "link": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:46:32 GMT",
+      "description": "It marks the Ukrainian president's first official audience with the Prince of Wales."
     },
     {
-      "title": "Business secretary warns against laws to slow AI development",
-      "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 14:43:37 GMT",
-      "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models."
+      "title": "Zelensky comes to UK with 'stark warning' on Russia",
+      "link": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 14:46:39 GMT",
+      "description": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine."
     },
     {
-      "title": "Police probe part of Lucy Letby investigation",
-      "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 14:06:13 GMT",
-      "description": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation."
+      "title": "Football regulator investigating senior Man City officials",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:57:30 GMT",
+      "description": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches."
     },
     {
-      "title": "Two men arrested after girl dies crossing Channel",
-      "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:48:30 GMT",
-      "description": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says."
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 15:21:07 GMT",
+      "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks."
     },
     {
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 13:04:25 GMT",
-      "description": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+      "title": "Israel is on the verge of a new government. What next?",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 19:41:02 GMT",
+      "description": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear."
     },
     {
-      "title": "I let an AI agent organise my life and it became weirdly protective of me",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 00:28:18 GMT",
-      "description": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen."
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 20:47:19 GMT",
+      "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe."
     },
     {
-      "title": "Meet the teenager balancing Disney fame with a pop breakthrough",
-      "link": "https://www.bbc.co.uk/news/articles/cj4gn0xwxqx9o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 00:19:34 GMT",
-      "description": "The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022."
+      "title": "Banksy tribute to Michael Caine appears in London",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 18:02:07 GMT",
+      "description": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes."
     },
     {
-      "title": "The games that made 2026 and the ones you might have missed",
-      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:17:43 GMT",
-      "description": "These are the games that caught our attention, and what they told us about the wider video game industry."
+      "title": "New IRA suspected to have sent letter bomb to army barracks in England",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1xjnz9xyo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:55:29 GMT",
+      "description": "Two further \"suspicious\" items are also being examined after being found at the barracks on Monday, counter terrorism police said."
     },
     {
-      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 01:04:36 GMT",
-      "description": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking"
+      "title": "Girl, 16, died from neck compression, inquest told",
+      "link": "https://www.bbc.co.uk/news/articles/cw782rz829ymo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 15:43:52 GMT",
+      "description": "Wania Islam was found unresponsive at her home address in Newham on 27 November, the inquest hears."
     },
     {
-      "title": "Slopaganda, human and mogging - what we can read into the words of the year",
-      "link": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 00:01:16 GMT",
-      "description": "Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary."
+      "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7wk2mwy3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 15:58:57 GMT",
+      "description": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards."
     },
     {
-      "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-      "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 06:08:17 GMT",
-      "description": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation."
+      "title": "Arrest after two men died in Channel crossing",
+      "link": "https://www.bbc.co.uk/news/articles/ckge308pl3v8o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 18:23:59 GMT",
+      "description": "A man is arrested after two people died attempting to cross the English Channel."
     },
     {
-      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 12:58:27 GMT",
-      "description": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches."
+      "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 19:31:34 GMT",
+      "description": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties."
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 16:08:49 GMT",
-      "description": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress."
+      "title": "The unexpected and surprising details in the 958-page Man City document",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 18:37:10 GMT",
+      "description": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
     },
     {
-      "title": "Two British men freed after 18 years in Dubai prison",
-      "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 11:04:08 GMT",
-      "description": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention."
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:10:26 GMT",
+      "description": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days."
     },
     {
-      "title": "Chicago Med star Marlyne Barrett dies aged 48",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 12:09:52 GMT",
-      "description": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine."
+      "title": "What do Australian teenagers think of the social media ban one year on?",
+      "link": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:51:28 GMT",
+      "description": "The BBC spoke to teenagers in Sydney and Brisbane, to hear if they think the under-16s social media ban has worked, one year on from its implementation."
     },
     {
-      "title": "The Christmas couple spreading joy to others as they remember their own loss",
-      "link": "https://www.bbc.co.uk/news/articles/cqp837k2n85xo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 07:20:30 GMT",
-      "description": "A semi-detached home in Bradford is a local landmark for children excited for the big day."
+      "title": "Why reading to kids can boost their life chances",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 00:08:46 GMT",
+      "description": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future."
     },
     {
-      "title": "Your go-to hangover food could be making you feel worse - four swaps to try instead",
-      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:15:13 GMT",
-      "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night"
+      "title": "Rapper Nemzzz on holding on to his Mancunian roots on a global stage",
+      "link": "https://www.bbc.co.uk/news/articles/c6p3e8nx32l2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:52:15 GMT",
+      "description": "The 22-year-old's in the middle of a world tour and his track with Travis Scott is in Grand Theft Auto 6."
     },
     {
-      "title": "Watch: World's largest wildlife crossing opens in California",
-      "link": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 20:03:29 GMT",
-      "description": "The Wallis Annenberg Wildlife Crossing near Los Angeles cost $114 million and took more than four years to complete."
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 20:04:54 GMT",
+      "description": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform."
     },
     {
-      "title": "Chinese cuisine gains Unesco cultural heritage status",
-      "link": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 08:23:26 GMT",
-      "description": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission."
+      "title": "The six 2026 champions who make up shortlist for Sports Personality of the Year",
+      "link": "https://www.bbc.co.uk/sport/articles/cqn70kp7d331o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 08:32:46 GMT",
+      "description": "Six contenders are shortlisted for the BBC's Sports Personality of the Year award, which will be announced on 13 December."
+    },
+    {
+      "title": "Belgian murderer swaps clothes with daughter to escape prison",
+      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:08:23 GMT",
+      "description": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019."
+    },
+    {
+      "title": "Hospitals given two years to eradicate corridor care",
+      "link": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 09:20:26 GMT",
+      "description": "Health secretary brings forward deadline to end practice of treating patients in makeshift areas."
+    },
+    {
+      "title": "Man murdered partner while their six children were in house",
+      "link": "https://www.bbc.co.uk/news/articles/cw053d00e5vgo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:10:20 GMT",
+      "description": "The murder of Lisa Smith was a \"callous, ferocious, cowardly\" attack, Leeds Crown Court hears."
+    },
+    {
+      "title": "Family tucks into gran's final Christmas pudding made in 1974",
+      "link": "https://www.bbc.co.uk/news/articles/c5pv9x7x1zkjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 18:15:14 GMT",
+      "description": "A man gives his verdict after gathering with family to bravely try his late gran's final Christmas pudding."
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:49:22 GMT",
+      "description": "The chipmaker said those weaknesses related to Huang's affair and other policy violations."
+    },
+    {
+      "title": "Pickford fined £86k for careless driving in Lamborghini",
+      "link": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 12:04:07 GMT",
+      "description": "The Everton and England goalkeeper admitted driving his supercar without due care and attention."
+    },
+    {
+      "title": "US pilot found with cocaine at Heathrow sentenced",
+      "link": "https://www.bbc.co.uk/news/articles/cmy861l30gn2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 16:23:49 GMT",
+      "description": "Captain Wayne Sigler, 64, turned up drunk at Heathrow to fly an American Airlines plane to Dallas."
     },
     {
       "title": "Download now",
@@ -130,22 +172,40 @@
       "description": "The BBC investigates a water company which left tens of thousands of homes without supply."
     },
     {
-      "title": "Russell Crowe stars as betrayed Roman general in the historical epic",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0026dmm/gladiator?at_mid=h97xnymUGq&at_campaign=Gladiator&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0026dmm&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator&at_bbc_team=BBC",
-      "published": "Fri, 27 Nov 2026 23:27:48 GMT",
-      "description": "A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winning epic"
+      "title": "How did poison get into the drinks that killed a couple in Vietnam?",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC",
+      "published": "Sat, 05 Dec 2026 06:00:00 GMT",
+      "description": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates."
     },
     {
-      "title": "Trump takes control of UK Championship final against Wu",
-      "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 16:27:23 GMT",
-      "description": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York."
+      "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 19:31:34 GMT",
+      "description": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties."
     },
     {
-      "title": "Emotional Verstappen passes Piastri for thrilling win",
-      "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 15:35:45 GMT",
-      "description": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages."
+      "title": "The unexpected and surprising details in the 958-page Man City document",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 18:37:10 GMT",
+      "description": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
+    },
+    {
+      "title": "Pochettino criticises Premier League over Yoro injury",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 15:56:57 GMT",
+      "description": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
+    },
+    {
+      "title": "A punch machine and overnight trains - Fury-Joshua talking points",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/ck0jxv7p5z50o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 08:07:12 GMT",
+      "description": "BBC Sport looks at the key talking points heading into arguably the biggest fight in British boxing history as rivals Tyson Fury and Anthony Joshua meet in Cardiff."
+    },
+    {
+      "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 10:00:24 GMT",
+      "description": "No clear winner has yet emerged in the private battle between Lewis Hamilton and Charles Leclerc at Ferrari. Can they work together in the interests of the team?"
     }
   ]
 }
