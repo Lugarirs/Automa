@@ -1,145 +1,133 @@
 {
-  "scraped_at": "2026-12-12 00:53:57 UTC",
+  "scraped_at": "2026-12-12 23:26:47 UTC",
   "source": "BBC News RSS",
-  "total": 32,
+  "total": 31,
   "headlines": [
     {
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-      "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 21:30:04 GMT",
-      "description": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 21:08:28 GMT",
+      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
     },
     {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 22:08:16 GMT",
-      "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "link": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 17:03:36 GMT",
+      "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
     },
     {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 22:21:56 GMT",
-      "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
+      "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+      "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 12:37:23 GMT",
+      "description": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday"
     },
     {
-      "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 00:11:39 GMT",
-      "description": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines."
+      "title": "Lacey Turner forced to withdraw from Strictly after injury",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 21:06:55 GMT",
+      "description": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show."
     },
     {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 20:56:01 GMT",
-      "description": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 23:17:00 GMT",
+      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
     },
     {
-      "title": "Who is 'ethical hacker' behind apparent passport details leak?",
-      "link": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 18:21:46 GMT",
-      "description": "Passport details appearing to belong to the Duke and Duchess of Sussex, French President Emmanuel Macron, former UK PM Boris Johnson and others were leaked."
+      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 18:40:53 GMT",
+      "description": "Former director general Lord Hall backed proposals for a household levy to fund the corporation"
     },
     {
-      "title": "Blind BBC News correspondent has surgery to remove both eyes",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 21:21:32 GMT",
-      "description": "Sean Dilley was born with congenital blindness and lost his remaining vision in 2014."
+      "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 15:14:14 GMT",
+      "description": "Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?"
     },
     {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 23:53:09 GMT",
-      "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 19:36:43 GMT",
+      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
     },
     {
-      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 19:32:10 GMT",
-      "description": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
+      "title": "A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 00:32:35 GMT",
+      "description": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
     },
     {
-      "title": "MP Sultana quits Your Party she founded with Corbyn",
-      "link": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 23:31:35 GMT",
-      "description": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\"."
+      "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+      "link": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 02:03:00 GMT",
+      "description": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process."
     },
     {
-      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "title": "Rare baby rhino makes first public appearance",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 14:07:29 GMT",
+      "description": "The one-month-old calf is exploring a bigger enclosure, and the public can help choose his name."
+    },
+    {
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 19:03:04 GMT",
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget."
+    },
+    {
+      "title": "Arrest made over Strictly Come Dancing lewd noises",
+      "link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 16:45:54 GMT",
+      "description": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested."
+    },
+    {
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 00:28:04 GMT",
-      "description": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information."
+      "published": "Sat, 12 Dec 2026 11:14:55 GMT",
+      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
     },
     {
-      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 14:55:06 GMT",
-      "description": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago."
+      "title": "Boy, 17, arrested after two die in four-vehicle crash",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 19:55:09 GMT",
+      "description": "A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police."
     },
     {
-      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-      "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 13:18:53 GMT",
-      "description": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent."
+      "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 11:48:31 GMT",
+      "description": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor"
     },
     {
-      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-      "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 01:04:29 GMT",
-      "description": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England."
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 07:42:08 GMT",
+      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
     },
     {
-      "title": "Eritreans flee to the mountains as military call-up intensifies",
-      "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 18:56:18 GMT",
-      "description": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+      "title": "'Mega fan' buys Mr Blobby suit for £3.5k at auction",
+      "link": "https://www.bbc.co.uk/news/articles/cm36gr2g6x6yo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 10:25:52 GMT",
+      "description": "The costume was one of three originals of the \"iconic\" 1990s TV character."
     },
     {
-      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
-      "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 17:06:23 GMT",
-      "description": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?"
+      "title": "Are you already spending too much? Here's how to stop",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 09:11:39 GMT",
+      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
     },
     {
-      "title": "Catherine hosts annual royal carol service at Westminster Abbey",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg279qjj4eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 19:35:22 GMT",
-      "description": "The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert."
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 09:57:07 GMT",
+      "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May."
     },
     {
-      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
-      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 15:11:21 GMT",
-      "description": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May."
-    },
-    {
-      "title": "Driving tests facing disruption from strike action next week",
-      "link": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 22:00:53 GMT",
-      "description": "The action could affect a range of driving tests although theory tests will go ahead as normal."
-    },
-    {
-      "title": "No decision has been made on BBC funding yet, says Burnham",
-      "link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 18:06:30 GMT",
-      "description": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation."
-    },
-    {
-      "title": "World's oldest person dies aged 117",
-      "link": "https://www.bbc.co.uk/news/articles/cj1dv1576x6qo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 20:27:20 GMT",
-      "description": "Ethel Caterham, of Lightwater in Surrey, has died aged 117."
-    },
-    {
-      "title": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 18:34:27 GMT",
-      "description": "Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist."
-    },
-    {
-      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
-      "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 17:48:41 GMT",
-      "description": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
+      "title": "Dog trapped on ledge for 30 hours found by thermal drone",
+      "link": "https://www.bbc.co.uk/news/articles/c6x294p4gr5yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 13:38:03 GMT",
+      "description": "The cocker spaniel called Charlie went missing in the Pentland Hills on Thursday evening."
     },
     {
       "title": "Download now",
@@ -160,40 +148,46 @@
       "description": "Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives"
     },
     {
-      "title": "Littler sweeps past Kist to start Worlds title defence",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 22:52:14 GMT",
-      "description": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist."
+      "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+      "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 21:19:01 GMT",
+      "description": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch."
     },
     {
-      "title": "Rosenior, a Paris derby and the Ligue 1 title race",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 16:57:15 GMT",
-      "description": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title."
+      "title": "More glory for Greaves with dominant win over Wade",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 23:25:19 GMT",
+      "description": "Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut."
     },
     {
-      "title": "What time are the ringwalks? All you need to know about Fury v Joshua",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 23:38:52 GMT",
-      "description": "All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff."
+      "title": "Liverpool's goalscoring problems prove costly for Iraola",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 19:03:24 GMT",
+      "description": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?"
     },
     {
-      "title": "When the world stopped for Cardiff's first Battle of Britain",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 08:47:39 GMT",
-      "description": "Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight."
+      "title": "Superb Sale beat Leinster in Dublin in Champions Cup thriller",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 19:25:09 GMT",
+      "description": "Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin."
     },
     {
-      "title": "Northampton seize victory at Stade in Champions Cup",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cry495gz4ldgo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 22:01:45 GMT",
-      "description": "Northampton close in on the knockout stages of the Champions Cup as young guns Archie McParland and James Pater shine in a hard-fought victory away to Stade Francais in Paris."
+      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 18:51:30 GMT",
+      "description": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss."
     },
     {
-      "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 17:44:45 GMT",
-      "description": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+      "title": "Britain's Smith beaten by Bivol as two-weight world title dream dashed",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 18:06:22 GMT",
+      "description": "Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol."
+    },
+    {
+      "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 16:36:17 GMT",
+      "description": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
     }
   ]
 }
