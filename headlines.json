@@ -1,133 +1,145 @@
 {
-  "scraped_at": "2026-12-12 23:26:47 UTC",
+  "scraped_at": "2026-12-13 23:16:11 UTC",
   "source": "BBC News RSS",
-  "total": 31,
+  "total": 32,
   "headlines": [
     {
-      "title": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 21:08:28 GMT",
-      "description": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area."
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 20:59:41 GMT",
+      "description": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation."
     },
     {
-      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-      "link": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 17:03:36 GMT",
-      "description": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says."
+      "title": "Widespread damage seen in town of Baric after factory explosion",
+      "link": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 12:57:57 GMT",
+      "description": "Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people."
     },
     {
-      "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-      "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 12:37:23 GMT",
-      "description": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday"
+      "title": "Burnham will stay and call out Putin if he joins G20 via video",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 21:36:18 GMT",
+      "description": "The prime minister tells reporters he will stay in meetings to \"call out\" Russia's invasion of Ukraine."
     },
     {
-      "title": "Lacey Turner forced to withdraw from Strictly after injury",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 21:06:55 GMT",
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 19:42:44 GMT",
+      "description": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026."
+    },
+    {
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "link": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 19:02:42 GMT",
+      "description": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy."
+    },
+    {
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 18:45:13 GMT",
+      "description": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\"."
+    },
+    {
+      "title": "TV actor Lee Majors dies aged 87",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 16:43:12 GMT",
+      "description": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man."
+    },
+    {
+      "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+      "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 21:00:24 GMT",
+      "description": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester."
+    },
+    {
+      "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+      "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 22:00:49 GMT",
+      "description": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee."
+    },
+    {
+      "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 06:01:25 GMT",
+      "description": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government."
+    },
+    {
+      "title": "Lacey Turner quit Strictly with suspected broken rib",
+      "link": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 16:28:26 GMT",
       "description": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show."
     },
     {
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 23:17:00 GMT",
-      "description": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
+      "title": "A plea that moved the PM - Goodburn wins Helen Rollason award",
+      "link": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 20:18:05 GMT",
+      "description": "Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research."
     },
     {
-      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 18:40:53 GMT",
-      "description": "Former director general Lord Hall backed proposals for a household levy to fund the corporation"
+      "title": "All of the winners from Sports Personality 2026",
+      "link": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 19:44:51 GMT",
+      "description": "Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show."
     },
     {
-      "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 15:14:14 GMT",
-      "description": "Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?"
+      "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+      "link": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 02:21:28 GMT",
+      "description": "\"Wrong, wrong, wrong,\" says one Austen biographer, as the new series faces backlash for rewriting some of the characters."
     },
     {
-      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 19:36:43 GMT",
-      "description": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade."
+      "title": "Cocaine has never been cheaper, purer, more available - or more deadly",
+      "link": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 01:08:30 GMT",
+      "description": "Cocaine deaths now outstrip those related to heroin, with drug charities warning people are underestimating the risks."
     },
     {
-      "title": "A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 00:32:35 GMT",
-      "description": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
+      "title": "Christmas travel and last day for post: Your essential guide to the festive period",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:10:35 GMT",
+      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
     },
     {
-      "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
-      "link": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 02:03:00 GMT",
-      "description": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process."
+      "title": "The hunt for missing flight MH370 is back on but will finding it solve the mystery?",
+      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:27:57 GMT",
+      "description": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?"
     },
     {
-      "title": "Rare baby rhino makes first public appearance",
-      "link": "https://www.bbc.co.uk/news/articles/cx7v2g1y22meo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 14:07:29 GMT",
-      "description": "The one-month-old calf is exploring a bigger enclosure, and the public can help choose his name."
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'",
+      "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:03:30 GMT",
+      "description": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences."
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 19:03:04 GMT",
-      "description": "Bart De Wever quits after months of failed negotiations over the country's budget."
+      "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+      "link": "https://www.bbc.co.uk/news/articles/cj752gxznryxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:28:39 GMT",
+      "description": "The comedians starred in the successful Monty Python troupe, but in recent years reports have emerged of a falling out."
     },
     {
-      "title": "Arrest made over Strictly Come Dancing lewd noises",
-      "link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 16:45:54 GMT",
-      "description": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested."
+      "title": "Archbishop of Westminster Richard Moth to become Cardinal",
+      "link": "https://www.bbc.co.uk/news/articles/cmx20zd9qxzlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 16:14:56 GMT",
+      "description": "Richard Moth will be one of seven new cardinals spanning Europe, Africa and the US appointed by Pope Leo."
     },
     {
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 11:14:55 GMT",
-      "description": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+      "title": "The Chase star in hospital after falling ill before panto",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnwg5nzgxo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 11:21:12 GMT",
+      "description": "Merseyside's Theatre Royal says Mark Labbett, nicknamed The Beast, was \"seriously unwell\"."
     },
     {
-      "title": "Boy, 17, arrested after two die in four-vehicle crash",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 19:55:09 GMT",
-      "description": "A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police."
+      "title": "Man charged after allegedly spitting at statue of murdered MP, Sir David Amess",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l420jlxko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 13:19:21 GMT",
+      "description": "The police investigation relates to a video posted on social media platform TikTok."
     },
     {
-      "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
-      "link": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 11:48:31 GMT",
-      "description": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor"
-    },
-    {
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 07:42:08 GMT",
-      "description": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
-    },
-    {
-      "title": "'Mega fan' buys Mr Blobby suit for £3.5k at auction",
-      "link": "https://www.bbc.co.uk/news/articles/cm36gr2g6x6yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 10:25:52 GMT",
-      "description": "The costume was one of three originals of the \"iconic\" 1990s TV character."
-    },
-    {
-      "title": "Are you already spending too much? Here's how to stop",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 09:11:39 GMT",
-      "description": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check."
-    },
-    {
-      "title": "Ferrari boss says controversial EV was launched in wrong colour",
-      "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 09:57:07 GMT",
-      "description": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May."
-    },
-    {
-      "title": "Dog trapped on ledge for 30 hours found by thermal drone",
-      "link": "https://www.bbc.co.uk/news/articles/c6x294p4gr5yo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 13:38:03 GMT",
-      "description": "The cocker spaniel called Charlie went missing in the Pentland Hills on Thursday evening."
+      "title": "Police warning after stuck lorry blocks famous pass",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 17:32:08 GMT",
+      "description": "Winnats Pass, which has a weight restriction, is known for its steep incline."
     },
     {
       "title": "Download now",
@@ -142,52 +154,46 @@
       "description": "Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin investigates."
     },
     {
+      "title": "Should Everyone Pay For The BBC?",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pr11cf?at_mid=HjCXVEggxc&at_campaign=Newscast_The_Week_Funding_The_BBC_Adult_Social_Care_And_The_Ten_Year_Plan_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=sounds&at_brand=p05299nl&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Newscast_The_Week_Funding_The_BBC_Adult_Social_Care_And_The_Ten_Year_Plan_news_rail&at_bbc_team=BBC&at_creation=News",
+      "published": "Sun, 13 Dec 2026 14:41:00 GMT",
+      "description": "Director-General Matt Brittin argues for the BBC’s future."
+    },
+    {
       "title": "Poppy Jay explores the appeal of being a tradwife",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC",
       "published": "Mon, 16 Nov 2026 06:00:00 GMT",
       "description": "Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives"
     },
     {
-      "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-      "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 21:19:01 GMT",
-      "description": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch."
+      "title": "Match of the Day",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 23:42:55 GMT",
+      "description": "Leaders Arsenal face Bournemouth on a busy Sunday in the Premier League."
     },
     {
-      "title": "More glory for Greaves with dominant win over Wade",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 23:25:19 GMT",
-      "description": "Beau Greaves dominates James Wade 3-0 for her first World Darts Championship victory, while scratch golfer Jack Drayton makes a dream debut."
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 19:42:44 GMT",
+      "description": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026."
     },
     {
-      "title": "Liverpool's goalscoring problems prove costly for Iraola",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 19:03:24 GMT",
-      "description": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?"
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 21:14:00 GMT",
+      "description": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army."
     },
     {
-      "title": "Superb Sale beat Leinster in Dublin in Champions Cup thriller",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cr9304v4vqzjo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 19:25:09 GMT",
-      "description": "Sale Sharks produce a superb performance to stun Leinster and hand the Irish province a rare Champions Cup pool stage loss in a thrilling pool one contest in Dublin."
+      "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 18:24:49 GMT",
+      "description": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?"
     },
     {
-      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 18:51:30 GMT",
-      "description": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss."
-    },
-    {
-      "title": "Britain's Smith beaten by Bivol as two-weight world title dream dashed",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 18:06:22 GMT",
-      "description": "Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol."
-    },
-    {
-      "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 16:36:17 GMT",
-      "description": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
+      "title": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
+      "link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 22:33:12 GMT",
+      "description": "English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational."
     }
   ]
 }
