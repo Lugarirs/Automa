@@ -1,175 +1,163 @@
 {
-  "scraped_at": "2026-12-23 15:17:29 UTC",
+  "scraped_at": "2026-12-24 15:10:09 UTC",
   "source": "BBC News RSS",
-  "total": 37,
+  "total": 35,
   "headlines": [
     {
-      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-      "link": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 05:21:15 GMT",
-      "description": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar."
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:27:00 GMT",
+      "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
     },
     {
-      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
-      "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 14:08:12 GMT",
-      "description": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
+      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:22:55 GMT",
+      "description": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding."
     },
     {
-      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
-      "link": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:48:59 GMT",
-      "description": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination."
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:11:03 GMT",
+      "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months."
     },
     {
-      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 00:36:26 GMT",
-      "description": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy"
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:08:05 GMT",
+      "description": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England."
     },
     {
-      "title": "Farage to receive state-funded armed security after increase in threats",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 13:33:31 GMT",
-      "description": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe."
+      "title": "Who died in 2026? Notable deaths of the year",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 00:09:06 GMT",
+      "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
     },
     {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:36:17 GMT",
-      "description": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+      "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
+      "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:11:00 GMT",
+      "description": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser."
     },
     {
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 13:25:05 GMT",
-      "description": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:29:05 GMT",
+      "description": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
     },
     {
-      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
-      "link": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 13:38:37 GMT",
-      "description": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January."
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:32:00 GMT",
+      "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     },
     {
-      "title": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
-      "link": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 13:18:40 GMT",
-      "description": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice."
-    },
-    {
-      "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
-      "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 05:57:57 GMT",
-      "description": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal."
-    },
-    {
-      "title": "The Man With No Name who became a giant of American cinema",
-      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 02:27:39 GMT",
-      "description": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
-    },
-    {
-      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood",
-      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:30:29 GMT",
-      "description": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director."
-    },
-    {
-      "title": "In pictures: Legendary actor and director's life on screen and off",
-      "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 02:35:21 GMT",
-      "description": "See images from his most famous films and a life that took him from the Oscars to the White House."
-    },
-    {
-      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 00:10:34 GMT",
-      "description": "Look back at some of the most striking photographs sent in by BBC Weather Watchers."
-    },
-    {
-      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 21:55:49 GMT",
-      "description": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him."
-    },
-    {
-      "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
-      "link": "https://www.bbc.co.uk/news/articles/c61wr217njx2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 00:44:43 GMT",
-      "description": "Psychologists and board game experts share their tips for keeping the peace at Christmas."
-    },
-    {
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 09:57:01 GMT",
-      "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China."
-    },
-    {
-      "title": "Lily Collins hints Emily in Paris could return after final series",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 04:06:40 GMT",
-      "description": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season."
-    },
-    {
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 00:24:28 GMT",
-      "description": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison."
-    },
-    {
-      "title": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 06:08:17 GMT",
-      "description": "With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions."
-    },
-    {
-      "title": "Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say",
-      "link": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 04:11:17 GMT",
-      "description": "Former staff from a chain of cat cafes have accused the business of mistreating the animals."
-    },
-    {
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 06:00:05 GMT",
-      "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order."
-    },
-    {
-      "title": "Bolton Wanderers footballer charged with rape",
-      "link": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:40:52 GMT",
-      "description": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues."
-    },
-    {
-      "title": "Pet owners given more information on vet costs as reforms kick in",
-      "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 15:14:00 GMT",
-      "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
-    },
-    {
-      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
-      "link": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:38:28 GMT",
-      "description": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia."
-    },
-    {
-      "title": "What we know about the planned sale of Red Cross HQ to Trump foundation",
-      "link": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 11:36:45 GMT",
-      "description": "The Trump administration's plan to sell off a building used by a humanitarian organisation has sparked controversy in Washington."
-    },
-    {
-      "title": "Joey Barton remains in prison as bail refused",
-      "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 11:26:55 GMT",
-      "description": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent."
-    },
-    {
-      "title": "Exceptionally mild weather could break Christmas temperature records",
-      "link": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:18:11 GMT",
+      "title": "UK could see one of its warmest Christmas Days on record",
+      "link": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:22:02 GMT",
       "description": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day."
+    },
+    {
+      "title": "Why the King's Christmas message is coming from Highgrove this year",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 22:00:01 GMT",
+      "description": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear."
+    },
+    {
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:52:12 GMT",
+      "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+    },
+    {
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:32:28 GMT",
+      "description": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\"."
+    },
+    {
+      "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 02:24:17 GMT",
+      "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018."
+    },
+    {
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 10:01:04 GMT",
+      "description": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years."
+    },
+    {
+      "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+      "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 06:01:20 GMT",
+      "description": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027."
+    },
+    {
+      "title": "Are female athletes being left behind in battle for brand power?",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 06:15:01 GMT",
+      "description": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap."
+    },
+    {
+      "title": "Watch: Santa takes to the slopes, seas and skies around the world",
+      "link": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 02:57:57 GMT",
+      "description": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way."
+    },
+    {
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 23:00:52 GMT",
+      "description": "Japan has its version of Christmas - with lights, cake and, often, a date"
+    },
+    {
+      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+      "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 07:51:44 GMT",
+      "description": "Christmas comes with new challenges and opportunities for young people not in employment or education."
+    },
+    {
+      "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 01:26:32 GMT",
+      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+    },
+    {
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 15:14:24 GMT",
+      "description": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items."
+    },
+    {
+      "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+      "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:54:32 GMT",
+      "description": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. \nMany people take to the waters in mass organised swims."
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:59:46 GMT",
+      "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
+    },
+    {
+      "title": "'I feel like an alien' says Zoella as she returns to YouTube",
+      "link": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:35:53 GMT",
+      "description": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\"."
+    },
+    {
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 14:53:43 GMT",
+      "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+    },
+    {
+      "title": "One in four Church of England senior bishop posts vacant at Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 06:00:04 GMT",
+      "description": "The Church is facing accusations that the appointment system is gridlocked by political differences."
     },
     {
       "title": "Download now",
@@ -178,52 +166,52 @@
       "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests"
     },
     {
-      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-      "published": "Wed, 23 Dec 2026 00:52:55 GMT",
-      "description": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir"
-    },
-    {
       "title": "Famous fans celebrate 50 years of Aardman's animation magic",
       "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
       "published": "Mon, 21 Dec 2026 22:01:00 GMT",
       "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman"
     },
     {
-      "title": "Robinson ranked world's best bowler - two years after nearly retiring",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 08:45:50 GMT",
-      "description": "Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change."
+      "title": "Barry to remain with England as Ipswich move off",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:59:24 GMT",
+      "description": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended."
     },
     {
-      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 11:26:55 GMT",
-      "description": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent."
+      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:26:21 GMT",
+      "description": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day."
     },
     {
-      "title": "A broken jaw and a thriving business - why is Paul still fighting?",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 07:28:17 GMT",
-      "description": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?"
+      "title": "'In the dark ages' - or is rugby finally letting stars shine?",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:18:37 GMT",
+      "description": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?"
     },
     {
-      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 06:57:24 GMT",
-      "description": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago."
+      "title": "Norwich name Tomasson head coach in Clement's absence",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:00:35 GMT",
+      "description": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
     },
     {
-      "title": "Palmer's mansion burgled during Chelsea match",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:14:32 GMT",
-      "description": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey."
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:56:24 GMT",
+      "description": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
     },
     {
-      "title": "Will Tour's super grand depart spark new golden era in UK?",
-      "link": "https://www.bbc.co.uk/sport/cycling/articles/cwj335jrg6zko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:07:40 GMT",
-      "description": "A momentous ‘super grand depart’ will bring the Tour de France back to the UK this summer – but can the yellow jersey inspire a wave of love for the bike? And the new and upcoming homegrown talent?"
+      "title": "'Fighting on Christmas Day' - Cameron on Mayer rematch",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwkgr4v3kz3go?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:29:45 GMT",
+      "description": "British world champion Chantelle Cameron will swap festive traditions for a Christmas Day rematch with American Mikaela Mayer in Dubai."
+    },
+    {
+      "title": "Saracens sign England and Lions prop Sinckler",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:17:18 GMT",
+      "description": "England and British and Irish Lions prop Kyle Sinckler will be eligible for a third World Cup after signing a one-year deal with Saracens."
     }
   ]
 }
