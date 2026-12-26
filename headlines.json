@@ -1,43 +1,121 @@
 {
-  "scraped_at": "2026-12-25 15:16:49 UTC",
+  "scraped_at": "2026-12-26 14:30:13 UTC",
   "source": "BBC News RSS",
-  "total": 27,
+  "total": 28,
   "headlines": [
     {
-      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-      "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 15:15:38 GMT",
-      "description": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home."
+      "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+      "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:35:20 GMT",
+      "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August."
     },
     {
-      "title": "Camilla misses traditional service at Sandringham due to flu",
-      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:18:05 GMT",
-      "description": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers."
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa."
     },
     {
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 13:03:48 GMT",
-      "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires."
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:50:26 GMT",
+      "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
     },
     {
-      "title": "China warns of global economic chaos over US chip law",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT",
-      "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 14:29:33 GMT",
+      "description": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains"
     },
     {
-      "title": "UK records its mildest Christmas Day morning on record",
-      "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 10:48:04 GMT",
-      "description": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains"
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:45:48 GMT",
+      "description": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level."
+    },
+    {
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:00:29 GMT",
+      "description": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year."
     },
     {
       "title": "Harry Potter fans and critics give their verdicts on new TV show",
       "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 13:00:11 GMT",
+      "published": "Fri, 25 Dec 2026 17:42:42 GMT",
       "description": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
+    },
+    {
+      "title": "Squeezable and stretchable - the year of the squishy",
+      "link": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:00:32 GMT",
+      "description": "Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them."
+    },
+    {
+      "title": "How to make money from unwanted Christmas presents",
+      "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 09:50:53 GMT",
+      "description": "From keeping labels intact to avoiding online scammers, experts share their tips."
+    },
+    {
+      "title": "The ice swimmer who lost her tolerance to cold and then found it again",
+      "link": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:00:55 GMT",
+      "description": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum."
+    },
+    {
+      "title": "From backstabbing to books: Rachel Duffy a year on from Traitors win",
+      "link": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 07:43:55 GMT",
+      "description": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\"."
+    },
+    {
+      "title": "Watch: Thousands gather on beaches for festive swims",
+      "link": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 14:02:08 GMT",
+      "description": "More than 1,000 people are estimated to have taken the plunge along the Suffolk coast over two days."
+    },
+    {
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 06:07:10 GMT",
+      "description": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown."
+    },
+    {
+      "title": "Man arrested on suspicion of Christmas Day murder",
+      "link": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 08:08:05 GMT",
+      "description": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned."
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+    },
+    {
+      "title": "Two men die in Christmas Day house fire",
+      "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 14:16:51 GMT",
+      "description": "Police and fire investigations are under way at a house on King Street in Gainsborough."
+    },
+    {
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 05:10:00 GMT",
+      "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+    },
+    {
+      "title": "Dad and son rescued from beach mud on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 09:29:57 GMT",
+      "description": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset."
+    },
+    {
+      "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 00:09:06 GMT",
+      "description": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026."
     },
     {
       "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
@@ -46,70 +124,28 @@
       "description": "How much attention did you pay to what happened in the world between January and March 2026?"
     },
     {
-      "title": "Couple who let a stranger in at Christmas hope their story has inspired others",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:31:12 GMT",
-      "description": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years."
+      "title": "Why TV prices are beating inflation",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 00:01:37 GMT",
+      "description": "When most things are getting more expensive, televisions have become better value. Why is that?"
     },
     {
-      "title": "How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:27:01 GMT",
-      "description": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period."
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:01:13 GMT",
+      "description": "Many relationships start at work, despite there being a host of emotional and professional risks."
     },
     {
-      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:06:55 GMT",
-      "description": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients."
+      "title": "Meet Donut - a deaf cat with the world's loudest miaow",
+      "link": "https://www.bbc.co.uk/news/articles/c6j4rr48158do?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 07:19:50 GMT",
+      "description": "The four-year-old Siberian cat, from Nottingham, is feline fine after scooping two world records."
     },
     {
-      "title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:35:33 GMT",
-      "description": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?"
-    },
-    {
-      "title": "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins",
-      "link": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 06:03:59 GMT",
-      "description": "Russia editor Steve Rosenberg is joined by cellist and Channel 4 News presenter Ciaran Jenkins"
-    },
-    {
-      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:02:53 GMT",
-      "description": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
-    },
-    {
-      "title": "Ignore talk of a divided society, Archbishop of Canterbury says",
-      "link": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:09:34 GMT",
-      "description": "Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves."
-    },
-    {
-      "title": "Murder arrest after man found stabbed in Birmingham house",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22l418qnno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:23:23 GMT",
-      "description": "The victim was declared dead at the property in the Springfield area on Christmas Eve, police say."
-    },
-    {
-      "title": "Hundreds brave wintery waters for Christmas Day dips",
-      "link": "https://www.bbc.co.uk/news/articles/cmy00nllz017o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:21:04 GMT",
-      "description": "Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning."
-    },
-    {
-      "title": "Storms bring flight chaos and flood warnings to US",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 01:21:15 GMT",
-      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
-    },
-    {
-      "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 22:28:24 GMT",
-      "description": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday."
+      "title": "Scottish dad goes viral for New York subway La Bamba performance",
+      "link": "https://www.bbc.co.uk/news/articles/cwnvvjrd4zn7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:32:55 GMT",
+      "description": "Tommy Mercado did not hesitate to belt out the song in front of passengers after it helped him through cancer treatment."
     },
     {
       "title": "Download now",
@@ -124,46 +160,16 @@
       "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman"
     },
     {
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:02:24 GMT",
-      "description": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963."
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 08:28:00 GMT",
+      "description": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
     },
     {
-      "title": "Take on BBC Sport's Christmas crossword",
-      "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 06:27:38 GMT",
-      "description": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get."
-    },
-    {
-      "title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:35:33 GMT",
-      "description": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?"
-    },
-    {
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 09:43:10 GMT",
-      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve."
-    },
-    {
-      "title": "When England's players held a Christmas panto",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:04:29 GMT",
-      "description": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas."
-    },
-    {
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 23:52:31 GMT",
-      "description": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai."
-    },
-    {
-      "title": "What is it like to play sport on Christmas Day?",
-      "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:13:50 GMT",
-      "description": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day."
+      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 08:53:15 GMT",
+      "description": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game."
     }
   ]
 }
