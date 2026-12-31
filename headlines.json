@@ -1,109 +1,139 @@
 {
-  "scraped_at": "2026-12-30 15:38:41 UTC",
+  "scraped_at": "2026-12-31 15:50:10 UTC",
   "source": "BBC News RSS",
-  "total": 36,
+  "total": 43,
   "headlines": [
     {
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 07:34:28 GMT",
-      "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\"."
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 13:29:33 GMT",
+      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
     },
     {
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:14:06 GMT",
-      "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out."
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 07:20:23 GMT",
+      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
     },
     {
-      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
-      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:02:34 GMT",
-      "description": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital."
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 08:35:33 GMT",
+      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
     },
     {
-      "title": "New UK-funded French task force to target small boat crossings from remote spots",
-      "link": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 08:27:38 GMT",
-      "description": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations."
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:11:44 GMT",
+      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
     },
     {
-      "title": "Family sentenced for keeping 84 dogs in squalid house likened to 'horror film'",
-      "link": "https://www.bbc.co.uk/news/articles/c9vg2z41vn68o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:37:22 GMT",
-      "description": "David Parkes, together with his wife and son, are indefinitely banned from keeping animals."
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:34:04 GMT",
+      "description": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
     },
     {
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:29:04 GMT",
-      "description": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve."
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
+      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
     },
     {
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:10:12 GMT",
-      "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\"."
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 14:55:56 GMT",
+      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
     },
     {
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:03:45 GMT",
-      "description": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change."
+      "title": "Family pay tribute to 'fearless' mother found dead in Dulwich home",
+      "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 15:45:42 GMT",
+      "description": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday."
     },
     {
-      "title": "Santos goalkeeper and baby son die in speedboat accident",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 08:23:09 GMT",
-      "description": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro."
+      "title": "Teen dies and eight in hospital after Dudley car and bus crash",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:31:08 GMT",
+      "description": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured."
     },
     {
-      "title": "Man charged with murder of his mother in south-east London",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:34:27 GMT",
-      "description": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club."
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 09:21:59 GMT",
+      "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
     },
     {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:47:35 GMT",
-      "description": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+      "title": "The dogs that survived a house of 'horror' and found loving homes",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 00:03:27 GMT",
+      "description": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry."
     },
     {
-      "title": "Stolen Christmas presents tracked down by police and returned within two hours",
-      "link": "https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:54:22 GMT",
-      "description": "The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police."
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 23:56:58 GMT",
+      "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
     },
     {
-      "title": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
-      "link": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 05:15:56 GMT",
-      "description": "Olivia Jackson says she has come to terms with her life-changing injuries."
+      "title": "'I started a petition as a worried mum' - honours for social media campaigners",
+      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 22:32:39 GMT",
+      "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
     },
     {
-      "title": "Vikings lead thousands in torchlight procession through Edinburgh",
-      "link": "https://www.bbc.co.uk/news/articles/c60rrzk1dlkno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:54:15 GMT",
-      "description": "Edinburgh's Hogmanay begins with a procession of 15,000 torchbearers creating a \"river of fire\" through the city."
+      "title": "Tabby Stoecker and Matt Weston among the sport recipients",
+      "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 22:31:28 GMT",
+      "description": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list."
     },
     {
-      "title": "The end of the world? Why some experts are worried - and others aren't",
-      "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 01:03:49 GMT",
-      "description": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?"
+      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 11:04:17 GMT",
+      "description": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding."
     },
     {
-      "title": "New video games and industry trends to watch in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 02:56:15 GMT",
-      "description": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch."
+      "title": "How does the UK honours system work?",
+      "link": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 22:33:01 GMT",
+      "description": "How the New Year, King's Birthday, and other UK honours are decided and awarded."
     },
     {
-      "title": "What reasons are US leaders giving for Cuba strikes?",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:43:44 GMT",
-      "description": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched."
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 01:57:48 GMT",
+      "description": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game."
+    },
+    {
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 00:07:05 GMT",
+      "description": "Questions are being raised about Britain's energy security and the system's increasing cost."
+    },
+    {
+      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 06:03:37 GMT",
+      "description": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions."
+    },
+    {
+      "title": "Why has the US banned Chinese cars?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 15:16:36 GMT",
+      "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+    },
+    {
+      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 02:10:25 GMT",
+      "description": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night."
+    },
+    {
+      "title": "Can the food we eat boost our mood?",
+      "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 01:18:06 GMT",
+      "description": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?"
     },
     {
       "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
@@ -112,52 +142,52 @@
       "description": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period."
     },
     {
-      "title": "How this year's hot weather affected the sugar in your tea",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy0xwxn90lo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 06:06:22 GMT",
-      "description": "How hot weather and drought conditions affected sugar beet production at British Sugar in Newark."
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 11:08:35 GMT",
+      "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
     },
     {
-      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-      "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 12:21:22 GMT",
-      "description": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board."
+      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 11:53:09 GMT",
+      "description": "Social media users contacted the police after Clarke posted footage of himself driving erratically."
     },
     {
-      "title": "Deportation review hearing for mother of Henry Nowak killer",
-      "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 12:45:14 GMT",
-      "description": "The review hearing for the mother of Henry Nowak's killer is due next week."
+      "title": "Crowd cheers as off-duty officer detains suspect",
+      "link": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:18:39 GMT",
+      "description": "Police say the teenager was being chased by a beat officer on a bicycle."
     },
     {
-      "title": "Resident investigated after eight killed in German building collapse",
-      "link": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:30:30 GMT",
-      "description": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident."
+      "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
+      "link": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 11:49:13 GMT",
+      "description": "'Hostile activity' ruled out after HMS Glasgow warship flooded"
     },
     {
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 02:07:07 GMT",
-      "description": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023."
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:52:37 GMT",
+      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
     },
     {
-      "title": "Man in his 30s stabbed to death in south London",
-      "link": "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:02:41 GMT",
-      "description": "Police say a murder investigation is under way after a man is stabbed in Battersea."
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 08:11:04 GMT",
+      "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
     },
     {
-      "title": "Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:47:17 GMT",
-      "description": "Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week."
+      "title": "Cardiff blood cancer patients isolate for weeks with just a commode",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 06:08:22 GMT",
+      "description": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made."
     },
     {
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:50:23 GMT",
-      "description": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes."
+      "title": "New video games and industry trends to watch in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 02:56:15 GMT",
+      "description": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch."
     },
     {
       "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -172,52 +202,64 @@
       "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests"
     },
     {
-      "title": "A fairy-tale comedy about a troll, a ghost and a witch",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033nbk?at_mid=iIwb7QukPi&at_campaign=The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Baddies&at_bbc_team=BBC",
-      "published": "Fri, 25 Dec 2026 15:36:40 GMT",
-      "description": "They're bad and bold, but clever? Not quite! A girl and a mouse show them what's right"
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "published": "Wed, 30 Dec 2026 06:00:00 GMT",
+      "description": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball"
     },
     {
-      "title": "A story of joy, release and love in the face of Parkinson's disease",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033ncc?at_mid=xQVOBCphVa&at_campaign=Onwards_and_Sideways&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033ncc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Onwards_and_Sideways&at_bbc_team=BBC",
-      "published": "Tue, 29 Dec 2026 22:51:30 GMT",
-      "description": "Life takes a sudden turn. Two strangers find love and joy while living with Parkinson’s"
+      "title": "Jason Manford hosts a spectacular celebration of musical theatre",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hk0?at_mid=NH2PTpcoBh&at_campaign=Biggest_Night_of_Musicals_by_the_National_Lottery&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001kjm5&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Biggest_Night_of_Musicals_by_the_National_Lottery&at_bbc_team=BBC",
+      "published": "Fri, 27 Nov 2026 06:00:00 GMT",
+      "description": "It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis"
     },
     {
-      "title": "England to discuss moving Root and Brook up order",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 12:00:07 GMT",
-      "description": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming."
+      "title": "Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
+      "published": "Fri, 11 Dec 2026 23:18:20 GMT",
+      "description": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory"
     },
     {
-      "title": "Santos goalkeeper and baby son die in speedboat accident",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 08:23:09 GMT",
-      "description": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro."
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:00:37 GMT",
+      "description": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
     },
     {
-      "title": "'We'll see if I come back' - Smith's uncertain future",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:16:28 GMT",
-      "description": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory."
+      "title": "Farke signs new Leeds deal until 2029",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 13:59:50 GMT",
+      "description": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029."
     },
     {
-      "title": "McIlroy eyes Masters history in 2027 before home Ryder Cup",
-      "link": "https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:32:05 GMT",
-      "description": "BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup."
+      "title": "Arsenal's Dowman signs first professional contract",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 12:01:21 GMT",
+      "description": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
     },
     {
-      "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 13:36:29 GMT",
-      "description": "Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship."
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 06:23:35 GMT",
+      "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve."
     },
     {
-      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 07:43:30 GMT",
-      "description": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea."
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 09:00:18 GMT",
+      "description": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?"
+    },
+    {
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:02:13 GMT",
+      "description": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules."
+    },
+    {
+      "title": "Who makes our pundits' Lions women XV?",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 11:55:47 GMT",
+      "description": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test."
     }
   ]
 }
