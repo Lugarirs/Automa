@@ -1,187 +1,157 @@
 {
-  "scraped_at": "2026-12-31 15:50:10 UTC",
+  "scraped_at": "2027-01-01 16:09:43 UTC",
   "source": "BBC News RSS",
-  "total": 43,
+  "total": 35,
   "headlines": [
     {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 13:29:33 GMT",
-      "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 10:43:50 GMT",
+      "description": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales."
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 07:20:23 GMT",
-      "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:47:07 GMT",
+      "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
     },
     {
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 08:35:33 GMT",
-      "description": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store."
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 13:10:09 GMT",
+      "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
     },
     {
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:11:44 GMT",
-      "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 10:41:37 GMT",
+      "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
     },
     {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:34:04 GMT",
-      "description": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
+      "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 14:22:43 GMT",
+      "description": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening."
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:33:17 GMT",
-      "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "link": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:16:53 GMT",
+      "description": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 14:55:56 GMT",
-      "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+      "title": "Teen dies after car carrying seven people crashes",
+      "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:26:53 GMT",
+      "description": "Police make five arrests in connection with the crash in the early hours of New Year's Day."
     },
     {
-      "title": "Family pay tribute to 'fearless' mother found dead in Dulwich home",
-      "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 15:45:42 GMT",
-      "description": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday."
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 02:07:11 GMT",
+      "description": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher."
     },
     {
-      "title": "Teen dies and eight in hospital after Dudley car and bus crash",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:31:08 GMT",
-      "description": "The 17-year-old driver died, while another teenager and five bus passengers were seriously injured."
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 00:03:29 GMT",
+      "description": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers."
     },
     {
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 09:21:59 GMT",
-      "description": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 13:48:33 GMT",
+      "description": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\""
     },
     {
-      "title": "The dogs that survived a house of 'horror' and found loving homes",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 00:03:27 GMT",
-      "description": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry."
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 06:39:10 GMT",
+      "description": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say."
     },
     {
-      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
-      "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 23:56:58 GMT",
-      "description": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams."
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 14:39:55 GMT",
+      "description": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
     },
     {
-      "title": "'I started a petition as a worried mum' - honours for social media campaigners",
-      "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 22:32:39 GMT",
-      "description": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety."
-    },
-    {
-      "title": "Tabby Stoecker and Matt Weston among the sport recipients",
-      "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 22:31:28 GMT",
-      "description": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list."
-    },
-    {
-      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 11:04:17 GMT",
-      "description": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding."
-    },
-    {
-      "title": "How does the UK honours system work?",
-      "link": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 22:33:01 GMT",
-      "description": "How the New Year, King's Birthday, and other UK honours are decided and awarded."
-    },
-    {
-      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-      "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 01:57:48 GMT",
-      "description": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game."
-    },
-    {
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 00:07:05 GMT",
-      "description": "Questions are being raised about Britain's energy security and the system's increasing cost."
-    },
-    {
-      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
-      "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:03:37 GMT",
-      "description": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions."
-    },
-    {
-      "title": "Why has the US banned Chinese cars?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 15:16:36 GMT",
-      "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
-    },
-    {
-      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
       "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 02:10:25 GMT",
-      "description": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night."
+      "published": "Fri, 01 Jan 2027 01:43:13 GMT",
+      "description": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night."
     },
     {
-      "title": "Can the food we eat boost our mood?",
-      "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 01:18:06 GMT",
-      "description": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?"
+      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 17:03:13 GMT",
+      "description": "How much attention did you pay to what happened in the world over the past seven days?"
     },
     {
-      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 02:22:06 GMT",
-      "description": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period."
+      "title": "Energy bills are soaring - here are four things you can do",
+      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 09:15:44 GMT",
+      "description": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
     },
     {
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 11:08:35 GMT",
-      "description": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope."
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 01:36:19 GMT",
+      "description": "Here is what you need to know about the payment that millions will receive from January."
     },
     {
-      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 11:53:09 GMT",
-      "description": "Social media users contacted the police after Clarke posted footage of himself driving erratically."
+      "title": "The rising cost of running - are marathons worth it?",
+      "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 08:45:41 GMT",
+      "description": "The cost of entering marathons is going up. BBC Sport looks into whether those who take part are being priced out of what is seen by many as a 'free sport'."
     },
     {
-      "title": "Crowd cheers as off-duty officer detains suspect",
-      "link": "https://www.bbc.co.uk/news/articles/cky99v47yz55o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:18:39 GMT",
-      "description": "Police say the teenager was being chased by a beat officer on a bicycle."
+      "title": "All you need to know about cancelling subscriptions as new rules come into force",
+      "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 08:59:50 GMT",
+      "description": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract."
     },
     {
-      "title": "'Sabotage' ruled out after HMS Glasgow warship flooded",
-      "link": "https://www.bbc.co.uk/news/articles/cm0445v9v4r0o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 11:49:13 GMT",
-      "description": "'Hostile activity' ruled out after HMS Glasgow warship flooded"
+      "title": "Lana Del Rey reveals release date for two new albums",
+      "link": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:19:42 GMT",
+      "description": "The US star has also shared the tracklists on what will be her first studio albums since 2023."
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:52:37 GMT",
-      "description": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city."
+      "title": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:39:51 GMT",
+      "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
     },
     {
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 08:11:04 GMT",
-      "description": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
+      "title": "Stop young people being 'left behind', archbishop says in new year speech",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:40:49 GMT",
+      "description": "Archbishop of Canterbury Dame Sarah Mullally used her new year message to highlight problems facing young people, including loneliness and unemployment."
     },
     {
-      "title": "Cardiff blood cancer patients isolate for weeks with just a commode",
-      "link": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:08:22 GMT",
-      "description": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made."
+      "title": "The Who to return with first album in nearly eight years in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 09:40:46 GMT",
+      "description": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring."
+    },
+    {
+      "title": "'Christmas ruined' after woman's car locked in car park",
+      "link": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 07:26:56 GMT",
+      "description": "A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park."
+    },
+    {
+      "title": "'They only want change' - One Cuban's hope for the future of the island",
+      "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 02:05:31 GMT",
+      "description": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December."
+    },
+    {
+      "title": "Lee Rigby killer accused of prison officer attack",
+      "link": "https://www.bbc.co.uk/news/articles/cm177rljkx1qo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 09:57:34 GMT",
+      "description": "Michael Adebolajo appears in court charged with attacking an officer at HMP Full Sutton, near  York."
     },
     {
       "title": "New video games and industry trends to watch in 2027",
@@ -220,46 +190,28 @@
       "description": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory"
     },
     {
-      "title": "Man Utd have clicked under Pochettino - Mainoo",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:00:37 GMT",
-      "description": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\"."
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:44:39 GMT",
+      "description": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment."
     },
     {
-      "title": "Farke signs new Leeds deal until 2029",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 13:59:50 GMT",
-      "description": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029."
+      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 14:19:26 GMT",
+      "description": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging."
     },
     {
-      "title": "Arsenal's Dowman signs first professional contract",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 12:01:21 GMT",
-      "description": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029."
+      "title": "Patterson-White can handle decider - Atkinson",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:36:19 GMT",
+      "description": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson."
     },
     {
-      "title": "Tribe could have lost some sight in right eye without Christmas operation",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 06:23:35 GMT",
-      "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve."
-    },
-    {
-      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-      "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 09:00:18 GMT",
-      "description": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?"
-    },
-    {
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:02:13 GMT",
-      "description": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules."
-    },
-    {
-      "title": "Who makes our pundits' Lions women XV?",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 11:55:47 GMT",
-      "description": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test."
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:50:54 GMT",
+      "description": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola."
     }
   ]
 }
